@@ -1,0 +1,4 @@
+/data/
+/envs/
+*.pyc
+.DS_Store
